@@ -1,6 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-YT-Rewind&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-YT-Rewind banner" />
 # MuseAi-YT-Rewind
+![YT Rewind hero banner](assets/hero.svg)
 > Rebuild a repeat-listen YouTube rewind from your own Google Takeout watch history — locally, with no API key.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
